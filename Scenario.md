@@ -4,6 +4,7 @@
 > Fragment 방식이란?  
 > Activity(화면)하나가 Fragment(창)을 여러 개 가지고서 서로 바꿔 주는 클래스  
 > [참고](https://developer.android.com/guide/components/fragments?hl=ko)
+
 각 Fragment(급식, 시간표, D-DAY, 추가 기능 화면, 여러 추가 기능 Fragment들)이 모두 Fragment를 상속한 클래스에서 관리합니다.  
 각 Fragment간의 전환은 스와이프(가로로 넘기기)(4개의 주요 Fragment), 버튼(추가 기능 선택)을 사용합니다.
 
@@ -22,16 +23,23 @@ Spinner라고 불리는 드랍 다운 리스트에서 학년 반을 선택하면
 
 # D-Day
 수능 날짜로부터 몇 일, 중간고사/기말고사 날짜로부터 몇 일, 내가 설정한 날짜로부터 몇 일 남았는지 알려 줍니다.
-이 기능 역시 개발자가 직접 수능 날짜, 중간고사/기말고사 날짜를 설정해 줘야 합니다.
+이 기능 역시 개발자가 직접 수능 날짜, 중간고사/기말고사 날짜를 설정해 줘야 합니다.  
 ![](https://lh3.googleusercontent.com/LMOZxiNdyR3LXXvM_HZzg5e0bd-JxXzB9gXl-wpCMiT9tE6fFLKxmG2LsI-1b9r1ug=w1920-h987-rw)
 
 # 더보기
-추가 메뉴들을 표시합니다. 학사일정, 단어, 공지사항, 학교소개, 개발자 정보가 있으며 클릭하면 해당 프래그먼트로 이동합니다.
+추가 메뉴들을 표시합니다. 학사일정, 단어, 공지사항, 학교소개, 개발자 정보가 있으며 클릭하면 해당 프래그먼트로 이동합니다.  
 ![](https://lh3.googleusercontent.com/kbmopFCHp4itNog8Tt_wH0zkJ8z0qWud4wQqn7DntIP3XYwxBk8mbnL1oe1VWxF3SVud=w1920-h987-rw)
 
 ## 더보기-학사일정
-
+레이아웃만 만들어져 있고 미구현 상태입니다.
+![](https://github.com/TeamKapp/Docs/blob/master/pic/Screenshot%20from%202018-05-22%2016-51-45.png?raw=true)
 ## 더보기-단어
+네이버 단어장에서 단어 5개를 불러와서 내용과 뜻을 띄워줍니다. 매일 단어가 바뀌므로 오늘의 영단어라고 메뉴 이름을 바꾸는 게 좋겠습니다.
+여전히 코드를 안 바꿔도 쓸만한 기능들 중 하나입니다.
 ## 더보기-공지사항
+서버를 구할 수 없어서 구현을 할 수 없었습니다...라고 뜹니다.
+~~아냐! 넌 할수있어!~~
 ## 더보기-학교소개
+[더보기-단어](#더보기-단어)로 이동합니다.
 ## 더보기-개발자 정보
+앱 로고가 떴다가 점점 어두워지며 Team kapp이라는 글씨가 페이드 인 했던 것으로 기억납니다.
