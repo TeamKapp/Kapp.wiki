@@ -31,7 +31,7 @@ Spinner라고 불리는 드랍 다운 리스트에서 학년 반을 선택하면
 ![](https://lh3.googleusercontent.com/kbmopFCHp4itNog8Tt_wH0zkJ8z0qWud4wQqn7DntIP3XYwxBk8mbnL1oe1VWxF3SVud=w1920-h987-rw)
 
 ## 더보기-학사일정
-레이아웃만 만들어져 있고 미구현 상태입니다.
+레이아웃만 만들어져 있고 미구현 상태입니다.  
 ![](https://github.com/TeamKapp/Docs/blob/master/pic/Screenshot%20from%202018-05-22%2016-51-45.png?raw=true)
 ## 더보기-단어
 네이버 단어장에서 단어 5개를 불러와서 내용과 뜻을 띄워줍니다. 매일 단어가 바뀌므로 오늘의 영단어라고 메뉴 이름을 바꾸는 게 좋겠습니다.
