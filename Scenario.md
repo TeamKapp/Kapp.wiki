@@ -12,6 +12,26 @@
 급식 데이터는 주간 급식(알러지 정보 등 여러 가지 세부 정보를 받을 수 있음), 월간 급식(간단한 정보 위주로 나옴)을 받을 수 있으며,  
 초기 버전에서 썼던 주간 급식 방식의 파싱도 코드 상에는 남아있습니다.  
 하지만 나이스 홈페이지가 개편되면서 API가 변경되었으므로 새로운 급식 파싱 방법을 찾거나, 혹은 이걸 쓰면 됩니다.[급식 파싱 API(비공인)](https://github.com/agemor/school-api)  
+![](https://lh3.googleusercontent.com/RcDFDK14O8oG3_oJhOOmxmVx42gnPY2yHC9PrBuUm4WBnd57LOjFIJD2AIyzs3XSEA=w1920-h987-rw)
 
 # 시간표
 스마트폰 내에 저장된 시간표를 불러옵니다.
+Spinner라고 불리는 드랍 다운 리스트에서 학년 반을 선택하면 시간표의 내용을 바꿔서 각 학년에 맞는 시간표를 구현하였다고 합니다.
+시간표는 DB 형태로 저장되며 자동 업데이트 기능은 없어서 개발자가 매 학기마다 업데이트시켜줘야 합니다.
+![](https://lh3.googleusercontent.com/kz1B6sAaLaKS1GIql4M4krzZfClfq4ejshIqKV9ydKcLbqDDDYUWmNsVOU3fyZ1YU84=w1920-h987-rw)
+
+# D-Day
+수능 날짜로부터 몇 일, 중간고사/기말고사 날짜로부터 몇 일, 내가 설정한 날짜로부터 몇 일 남았는지 알려 줍니다.
+이 기능 역시 개발자가 직접 수능 날짜, 중간고사/기말고사 날짜를 설정해 줘야 합니다.
+![](https://lh3.googleusercontent.com/LMOZxiNdyR3LXXvM_HZzg5e0bd-JxXzB9gXl-wpCMiT9tE6fFLKxmG2LsI-1b9r1ug=w1920-h987-rw)
+
+# 더보기
+추가 메뉴들을 표시합니다. 학사일정, 단어, 공지사항, 학교소개, 개발자 정보가 있으며 클릭하면 해당 프래그먼트로 이동합니다.
+![](https://lh3.googleusercontent.com/kbmopFCHp4itNog8Tt_wH0zkJ8z0qWud4wQqn7DntIP3XYwxBk8mbnL1oe1VWxF3SVud=w1920-h987-rw)
+
+## 더보기-학사일정
+
+## 더보기-단어
+## 더보기-공지사항
+## 더보기-학교소개
+## 더보기-개발자 정보
